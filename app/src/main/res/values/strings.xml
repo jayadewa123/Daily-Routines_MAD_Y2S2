@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wellness Tracker</string>
+    
+    <!-- Navigation -->
+    <string name="nav_daily_routines">Daily Routines</string>
+    <string name="nav_habits">Habit Tracker</string>
+    <string name="nav_mood">Mood Journal</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Daily Routines -->
+    <string name="daily_routines_title">Daily Healthy Routines</string>
+    <string name="hydration_title">Hydration</string>
+    <string name="hydration_desc">Drink 8–10 glasses (2–3L) of water daily, one glass after waking up. Prevents dehydration, headaches, fatigue, kidney issues, and supports digestion.</string>
+    <string name="physical_activity_title">Physical Activity</string>
+    <string name="physical_activity_desc">Walk 8,000–10,000 steps or do 30 mins exercise daily. Improves heart health, mood, and energy; prevents obesity and chronic disease.</string>
+    <string name="stress_management_title">Stress Management</string>
+    <string name="stress_management_desc">Practice 10–15 mins meditation/mindfulness daily. Reduces stress, improves focus, sleep, and emotional balance.</string>
+    <string name="balanced_diet_title">Balanced Diet</string>
+    <string name="balanced_diet_desc">Eat 3 healthy meals (fruits, veggies, protein, whole grains). Avoid junk food and overeating. Supports immunity and prevents disease.</string>
+    <string name="sleep_detox_title">Sleep &amp; Digital Detox</string>
+    <string name="sleep_detox_desc">Get 7–8 hours of sleep. Limit screens/caffeine before bed. Boosts focus, memory, mood, and immunity.</string>
+    
+    <!-- Habit Tracker -->
+    <string name="habit_tracker_title">Daily Habit Tracker</string>
+    <string name="add_habit">Add Habit</string>
+    <string name="edit_habit">Edit Habit</string>
+    <string name="delete_habit">Delete Habit</string>
+    <string name="habit_name">Habit Name</string>
+    <string name="habit_goal">Daily Goal</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="mark_complete">Mark Complete</string>
+    <string name="completed">Completed</string>
+    <string name="today_progress">Today\'s Progress</string>
+    
+    <!-- Mood Journal -->
+    <string name="mood_journal_title">Mood Journal</string>
+    <string name="add_mood">Add Mood Entry</string>
+    <string name="mood_note">How are you feeling?</string>
+    <string name="mood_date">Date</string>
+    <string name="mood_time">Time</string>
+    <string name="select_mood">Select Your Mood</string>
+    <string name="mood_history">Mood History</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="water_reminder">Water Reminder</string>
+    <string name="reminder_interval">Reminder Interval (minutes)</string>
+    <string name="enable_notifications">Enable Notifications</string>
+    <string name="theme_settings">Theme</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="loading">Loading...</string>
+    <string name="no_data">No data available</string>
+</resources>

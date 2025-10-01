@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--what the app can do-->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <!--basic app settings (icon,name,theme)-->
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ic_wellness_hero"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/circle_background"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.WellnessApp"
+        tools:targetApi="31">
+
+        <!--main screen-->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.WellnessApp">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--handles reminders-->
+        <receiver
+            android:name=".WaterReminderReceiver"
+            android:exported="false" />
+
+        <!-- runs background-->
+        <service
+            android:name=".WaterReminderService"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Habit Name"
+        style="@style/TitleText"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/et_habit_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="e.g., Drink Water, Exercise, Meditate"
+        android:background="@color/background_light"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Daily Goal (Optional)"
+        style="@style/TitleText"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/et_habit_goal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="e.g., 8 glasses, 30 minutes, 10000 steps"
+        android:background="@color/background_light"
+        android:padding="12dp" />
+
+</LinearLayout>
